@@ -61,6 +61,7 @@ Then follow the [quickstart](https://www.uncoil.dev/docs/quickstart) to send you
 | [uncoil-js](https://github.com/Uncoil-dev/uncoil-js) | TypeScript SDK, `@uncoil.dev/sdk` on npm |
 | [uncoil-python](https://github.com/Uncoil-dev/uncoil-python) | Python SDK, `uncoil-sdk` on PyPI |
 | [skill](https://github.com/Uncoil-dev/skill) | Skills and plugins for Claude Code, Codex, Cursor and OpenCode |
+| [uncoil-spend](https://github.com/Uncoil-dev/uncoil-spend) | Command line tool that shows what Claude Code and Codex cost you, `uncoil-spend` on npm |
 | [docs](https://github.com/Uncoil-dev/docs) | The documentation at uncoil.dev/docs |
 | [blog](https://github.com/Uncoil-dev/blog) | Posts at uncoil.dev/blog |
 
