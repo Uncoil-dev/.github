@@ -4,4 +4,4 @@ Please report vulnerabilities privately, by email to [security@uncoil.dev](mailt
 
 Do not open a public issue or pull request for a security problem.
 
-We acknowledge every report within 5 working days. The full policy is in the main repository's [SECURITY.md](https://github.com/Uncoil-dev/Uncoil/blob/main/SECURITY.md), and the [security page](https://www.uncoil.dev/security) describes how Uncoil handles data.
+We aim to acknowledge reports within 5 working days. The full policy is in the main repository's [SECURITY.md](https://github.com/Uncoil-dev/Uncoil/blob/main/SECURITY.md), and the [security page](https://www.uncoil.dev/security) describes how Uncoil handles data.
